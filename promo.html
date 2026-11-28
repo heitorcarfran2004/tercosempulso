@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- Oferta de saida (back redirect) do Terco de Pulso: quem tenta voltar na pagina principal cai aqui (/promo).
      Modelada da promo italiana (funis/tercos-artesanais/promo.html). Sem back redirect aqui, para nao criar loop.
-     Preco: R$ 9,90 = o que o checkout pay.wiapy.com/HipeRwfesjK cobra (lido no checkout em 06/11/2026). -->
+     Preco: R$ 9,90 = o que o checkout pay.cakto.com.br/ams2tnx cobra (lido no checkout em 06/11/2026). -->
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -118,8 +118,8 @@ footer{text-align:center;font-size:12.5px;color:var(--ink-soft);padding:6px 18px
 
 <script>
 (function(){
- /* ---- Checkout da oferta de saida (R$ 9,90, Wiapy) com as UTMs que vieram da pagina principal ---- */
- var PROMO = 'https://pay.wiapy.com/HipeRwfesjK';
+ /* ---- Checkout da oferta de saida (R$ 9,90, Cakto) com as UTMs que vieram da pagina principal ---- */
+ var PROMO = 'https://pay.cakto.com.br/ams2tnx';
  var q=location.search.replace(/^\?/,'');
  function comQ(u){return q?u+(u.indexOf('?')>=0?'&':'?')+q:u}
  document.querySelectorAll('a.checkout').forEach(function(a){a.href=comQ(PROMO)});

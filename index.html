@@ -534,9 +534,9 @@ footer{color:var(--l-ink-soft);font-size:12.5px}
 <script>
 (function(){
  /* ---- Preco e checkout: tudo aqui ---- */
- var CHECKOUT = 'https://pay.wiapy.com/PlrKEzykqK1t';  /* Plano Basico R$ 17,90 (Wiapy). Unico lugar do link; as UTMs da URL vao junto. */
- var CHECKOUT_COMPLETO = 'https://pay.wiapy.com/HjYbn2fCxwC';  /* Plano Completo R$ 27,90 (Wiapy, 16/11/2026) */
- var BACK = 'https://pay.wiapy.com/HipeRwfesjK';  /* checkout da oferta de saida (R$ 9,90): usado no botao da promo.html; aqui so liga o back redirect para /promo */
+ var CHECKOUT = 'https://pay.cakto.com.br/37dwset';  /* Plano Basico R$ 17,90 (Cakto, 28/11/2026). Unico lugar do link; as UTMs da URL vao junto. */
+ var CHECKOUT_COMPLETO = 'https://pay.cakto.com.br/agrruyd';  /* Plano Completo R$ 27,90 (Cakto, 28/11/2026) */
+ var BACK = 'https://pay.cakto.com.br/ams2tnx';  /* checkout da oferta de saida (R$ 9,90): usado no botao da promo.html; aqui so liga o back redirect para /promo */
  var T = {pB:17.90, pC:27.90, peca:50, b:[27,19,19,19,17,19,19,17,27,17]};  /* reais: Basico, Completo, preco da peca pronta citado nos anuncios e valor de cada bonus */
  function f(n){return 'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2})}
  function f2(n){return 'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}
